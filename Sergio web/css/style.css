@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f9f4ec; /* crema claro */
+    color: #333;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: #e6dcc8;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #6f4e37; /* café elegante */
+    margin: 0;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #4b3621;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #8b5e3c;
+}
+
+/* ===== CONTENIDO ===== */
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* TÍTULO PRINCIPAL */
+main h2 {
+    color: #5a3e2b; /* café oscuro */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* SUBTÍTULOS */
+main h3 {
+    color: #8b5e3c; /* café claro bonito */
+    margin-top: 30px;
+}
+
+/* TEXTO */
+main p {
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* IMAGEN ESTÁNDAR */
+main img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* ===== BOTÓN ===== */
+.boton {
+    display: inline-block;
+    background-color: #6f4e37;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 25px;
+}
+
+.boton:hover {
+    background-color: #5a3e2b;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    background-color: #e6dcc8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    color: #4b3621;
+}
